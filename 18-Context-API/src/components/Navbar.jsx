@@ -1,10 +1,13 @@
-import React from 'react'
+import { useContext } from 'react'
+import Nav2 from './Nav2'
+import { ThemeDataContext } from '../context/ThemeContext'
 
-const Navbar = (props) => {
-  console.log(props)
+const Navbar = () => {
+const [theme] =  useContext(ThemeDataContext)
   return (
-    <div className='nav'>
+    <div className={theme}>
     <h2>Lemon</h2>
+    <Nav2  />
     </div>
   )
 }
